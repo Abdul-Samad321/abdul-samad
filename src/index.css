@@ -1,0 +1,17 @@
+@import "tailwindcss";
+body {
+  margin: 0;
+  transition: all 0.3s ease;
+}
+
+/* DARK */
+body[data-theme="dark"] {
+  background: #0f172a;
+  color: #e2e8f0;
+}
+
+/* LIGHT */
+body[data-theme="light"] {
+  background: #f8fafc;
+  color: #0f172a;
+}
