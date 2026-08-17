@@ -69,7 +69,7 @@ const MyContact = () => {
     },
     {
       icon: <CgWebsite className="text-3xl text-[#38bdf8]" />,
-      text: "https://abdul-samad.sigma.vercel.app/",
+      text: "https://abdul-samad-sigma.vercel.app/",
       link: "https://abdul-samad-sigma.vercel.app/",
     },
   ];
@@ -78,15 +78,17 @@ const MyContact = () => {
     <Fragment>
       <section
         id="contact"
-        className={`relative py-24 px-6 min-h-screen overflow-hidden ${isDark ? "bg-gray-900" : "bg-gray-100"
-          }`}
+        className={`relative py-24 px-6 min-h-screen overflow-hidden ${
+          isDark ? "bg-gray-900" : "bg-gray-100"
+        }`}
       >
         <div className="max-w-7xl mx-auto">
 
           {/* Heading */}
           <div className="text-center mb-16">
-            <h1 className={`text-4xl md:text-5xl font-bold mb-4 ${isDark ? "text-white" : "text-gray-900"
-              }`}>
+            <h1 className={`text-4xl md:text-5xl font-bold mb-4 ${
+              isDark ? "text-white" : "text-gray-900"
+            }`}>
               Get In <span className="text-[#38bdf8]">Touch</span>
             </h1>
 
@@ -98,11 +100,13 @@ const MyContact = () => {
           <div className="flex flex-col lg:flex-row gap-12">
 
             {/* FORM */}
-            <div className={`w-full lg:w-1/2 p-10 rounded-2xl shadow-2xl ${isDark ? "bg-gray-800" : "bg-white"
-              }`}>
+            <div className={`w-full lg:w-1/2 p-10 rounded-2xl shadow-2xl ${
+              isDark ? "bg-gray-800" : "bg-white"
+            }`}>
 
-              <h2 className={`text-2xl font-semibold mb-8 ${isDark ? "text-white" : "text-gray-900"
-                }`}>
+              <h2 className={`text-2xl font-semibold mb-8 ${
+                isDark ? "text-white" : "text-gray-900"
+              }`}>
                 Send me a message
               </h2>
 
@@ -151,11 +155,13 @@ const MyContact = () => {
             </div>
 
             {/* CONTACT INFO */}
-            <div className={`w-full lg:w-1/2 p-10 rounded-2xl shadow-2xl ${isDark ? "bg-gray-800" : "bg-white"
-              }`}>
+            <div className={`w-full lg:w-1/2 p-10 rounded-2xl shadow-2xl ${
+              isDark ? "bg-gray-800" : "bg-white"
+            }`}>
 
-              <h2 className={`text-2xl font-semibold mb-8 ${isDark ? "text-white" : "text-gray-900"
-                }`}>
+              <h2 className={`text-2xl font-semibold mb-8 ${
+                isDark ? "text-white" : "text-gray-900"
+              }`}>
                 Contact Information
               </h2>
 
@@ -163,14 +169,14 @@ const MyContact = () => {
                 {contactInfo.map((item, index) => (
                   <div
                     key={index}
-                    className="flex items-start gap-4 p-4 bg-gray-100 rounded-lg text-gray-900"
+                    className="flex items-center gap-4 p-4 bg-gray-100 rounded-lg text-gray-900 min-w-0"
                   >
-                    <div>{item.icon}</div>
+                    <div className="shrink-0">{item.icon}</div>
                     <a
                       href={item.link}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="text-gray-900"
+                      className="text-gray-900 break-all"
                     >
                       {item.text}
                     </a>
