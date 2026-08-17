@@ -70,7 +70,7 @@ const MyContact = () => {
     {
       icon: <CgWebsite className="text-3xl text-[#38bdf8]" />,
       text: "https://abdul-samad.vercel.app/",
-      link: "https://abdul-samad.vercel.app/",
+      link: "https://abdul-samad-sigma.vercel.app/",
     },
   ];
 
